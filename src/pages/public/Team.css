@@ -1,0 +1,140 @@
+.department-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  background: linear-gradient(to right, #6366f1, #a78bfa);
+  -webkit-background-clip : text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 2rem;
+}
+
+.department-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.team-card img {
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover img {
+  transform: scale(1.05);
+}
+
+.team-card .team-text {
+  padding: 1rem;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.team-card .team-text h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.team-card .team-text .role {
+  font-size: 0.875rem;
+  color: #4f46e5;
+  margin-top: 0.25rem;
+}
+
+.team-card .team-text .bio {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin-top: 0.5rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  max-width: 28rem;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+
+.modal-img {
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  color: #64748b;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.modal-close:hover {
+  color: #ef4444;
+}
+
+@media (max-width: 1024px) {
+  .team-card img {
+    height: 18rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-card img {
+    height: 16rem;
+  }
+  .team-card .team-text h3 {
+    font-size: 1.125rem;
+  }
+  .team-card .team-text .role {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-card img {
+    height: 14rem;
+  }
+  .team-card .team-text h3 {
+    font-size: 1rem;
+  }
+  .team-card .team-text .role {
+    font-size: 0.75rem;
+  }
+}
